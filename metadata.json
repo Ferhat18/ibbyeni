@@ -1,0 +1,5 @@
+{
+  "name": "IBB Meclis Gündem Ayrıştırıcı",
+  "description": "İstanbul Büyükşehir Belediyesi meclis toplantı gündem maddelerini otomatik olarak tablo formatına dönüştüren, glassmorphism tasarımlı analiz aracı.",
+  "requestFramePermissions": []
+}
